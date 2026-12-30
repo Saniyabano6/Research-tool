@@ -1,11 +1,13 @@
+
 streamlit
 langchain==0.3.26
 langchain-community==0.3.27
 langchain-text-splitters==0.3.8
-langchain-huggingface
 langchain-groq
+langchain-huggingface
 faiss-cpu
 sentence-transformers
+unstructured
 python-dotenv
 pandas
 numpy
