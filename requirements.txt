@@ -2,6 +2,7 @@
 streamlit
 langchain==0.3.26
 langchain-community==0.3.27
+langchain-core==0.3.67
 langchain-text-splitters==0.3.8
 langchain-groq
 langchain-huggingface
